@@ -1,0 +1,25 @@
+/*
+ * Site-specific tweaks layered on top of the paperesque theme.
+ * Loaded after the theme's stylesheet by layouts/partials/head-customisation.html,
+ * so the theme itself stays unmodified and `git subtree pull` merges cleanly.
+ */
+
+/* Gold accent in the nav bar and page footers. */
+:root {
+  --color-header-brand-secondary: #FFC20A; /* theme default: #FFA17F */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-header-brand-secondary: #8C6D1F; /* theme default: #754A3A */
+  }
+}
+
+/* Inline Font Awesome icons (layouts/partials/fontawesome.html). */
+.inline-svg {
+  display: inline-block;
+  height: 1.15rem;
+  width: 1.15rem;
+  top: 0.15rem;
+  position: relative;
+}
