@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://eirnf.github.io/'
 locale = 'en-us'
 title = 'esteban'
 
@@ -27,3 +27,11 @@ path = "github.com/mfg92/hugo-shortcode-gallery"
 # GitHub Actions workflow can persist them between runs.
 [caches.images]
   dir = ':cacheDir/:project/images'
+
+# Gallery pages link only resized copies of each photo (see imageResizeOptions in
+# the gallery shortcodes), so don't also publish the multi-megabyte original scans.
+[[cascade]]
+  [cascade.build]
+    publishResources = false
+  [cascade.target]
+    path = '/photography/**'

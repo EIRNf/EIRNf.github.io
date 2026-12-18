@@ -15,11 +15,12 @@
   }
 }
 
-/* Inline Font Awesome icons (layouts/partials/fontawesome.html). */
+/* Inline Font Awesome icons (layouts/shortcodes/fontawesome.html). */
 .inline-svg {
   display: inline-block;
   height: 1.15rem;
   width: 1.15rem;
   top: 0.15rem;
   position: relative;
+  margin-right: 0.3rem; /* minified HTML drops the spaces between icons */
 }

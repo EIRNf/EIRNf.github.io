@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Site icon: navy tile with the nav bar's gold diagonal corner and a white "e". -->
+  <defs><clipPath id="tile"><rect width="64" height="64" rx="12"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#00223E"/>
+    <path d="M64 38V64H38Z" fill="#FFC20A"/>
+  </g>
+  <path d="M15 31H45A15 15 0 1 0 41.49 40.64" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+</svg>
