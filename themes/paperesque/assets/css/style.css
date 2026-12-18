@@ -34,7 +34,7 @@
   */
   --color-header-brand-primary: #00223E;
   --color-header-brand-secondary-ddopacity: #00223EDD;
-  --color-header-brand-secondary: #FFC20A; /* site customisation (upstream: #FFA17F) */
+  --color-header-brand-secondary: #FFA17F;
 
   /* this color comes from reboot.css */
   --color-link-text: #007bff;
@@ -84,7 +84,7 @@
     */
     --color-header-brand-primary: #08151E;
     --color-header-brand-secondary-ddopacity: #08151EDD;
-    --color-header-brand-secondary: #8C6D1F; /* site customisation (upstream: #754A3A) */
+    --color-header-brand-secondary: #754A3A;
 
     --color-link-text: #2381E5;
     --color-link-hover: #268FFF;
@@ -182,15 +182,6 @@ body {
 
 body.look-sheet-bkg {
   background-color: var(--color-sheet-bg);
-}
-
-/* site customisation: inline Font Awesome icons (layouts/partials/fontawesome.html) */
-.inline-svg {
-  display: inline-block;
-  height: 1.15rem;
-  width: 1.15rem;
-  top: 0.15rem;
-  position: relative;
 }
 
 @media(min-width: 720px) {

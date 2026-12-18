@@ -1,7 +1,5 @@
-{{ define "main" }}
-  <main id="main">
-    <div>
-        <img src="../data/404.gif">
-    </div>
-  </main>
+{{ define "content" }}
+<section id="main" class="content-container article-pad-v">
+  <img src="{{ "404.gif" | relURL }}" alt="404: page not found" width="480" height="270">
+</section>
 {{ end }}

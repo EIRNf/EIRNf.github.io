@@ -1,0 +1,7 @@
+{{- /* Overrides the theme's empty hook (themes/paperesque/layouts/_partials/head-customisation.html).
+       Rendered after the theme's stylesheet, so rules in assets/css/custom.css win. */ -}}
+{{- with resources.Get "css/custom.css" }}
+  {{- with . | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" />
+  {{- end }}
+{{- end }}
